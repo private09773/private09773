@@ -2,7 +2,7 @@
 
 ![Zanop Cover](https://raw.githubusercontent.com/Zanop-Technologies/zanop-website/refs/heads/main/assets/cover.svg)
 
-> I am the founder of **Zanop Technologies** and I have been contributing and designing there for 4 years since 2022, I am the founder there.
+> I am the founder of **Zanop Technologies** and I have been contributing and designing there for 4 years since 2022, I am the founder there. Before you email me, I do not want anyone to tell me to sell my project.
 
 ## My Projects
 
