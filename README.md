@@ -45,3 +45,6 @@ Discord: [Zanop Technologies](https://discord.gg/ejpFwe3RzW)
 
 
 For inquiries, contact me at <johnadman@zanop-technologies.cc.cd> **for questions and recruitment only**. Also contact me by my Discord, `private09773`.
+
+## Stats
+![My Stats](https://github-readme-stats.vercel.app/api?username=private09773&theme=prussian&show_icons=true&hide_border=true&count_private=true)
