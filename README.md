@@ -49,3 +49,4 @@ For inquiries, contact me at <johnadman@zanop-technologies.cc.cd> **for question
 ## Stats
 ![My Stats](https://github-readme-stats.vercel.app/api?username=private09773&theme=prussian&show_icons=true&hide_border=true&count_private=true)
 ![GitHub Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=private09773&theme=prussian&show_icons=true&hide_border=true&layout=compact)
+![GitHub Stats](https://streak-stats.demolab.com?user=private09773&theme=prussian&hide_border=true)
